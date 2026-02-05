@@ -1,0 +1,5 @@
+# Force all .swift files to be treated as Swift
+*.swift linguist-language=Swift
+
+# Optional: Ensure documentation or other non-code files don't skew stats
+# *.md linguist-documentation
